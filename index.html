@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="STUDY WAY — учебный центр. Языки и математика, расписание и онлайн-запись.">
+<meta name="theme-color" content="#071426">
+<title>STUDY WAY — Учебный центр</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top" id="topbar"><div class="wrap nav">
+  <a class="brand" href="#home" data-act="home"><img src="/logo.jpg" alt="" class="logo"><span>STUDY WAY<small>EDUCATION CENTER</small></span></a>
+  <nav class="links" id="navlinks">
+    <a href="#courses" data-i="navCourses">Курсы</a><a href="#about" data-i="navAbout">О центре</a><a href="#schedule" data-i="navSchedule">Расписание</a><a href="#news" data-i="navNews">Новости</a><a href="#reviews" data-i="navReviews">Отзывы</a><a href="#faq" data-i="navFaq">Вопросы</a><a href="#contacts" data-i="navContacts">Контакты</a>
+  </nav>
+  <div class="actions">
+    <select class="lang" id="language" aria-label="Language"><option value="ru">RU</option><option value="ky">KG</option><option value="en">EN</option></select>
+    <button class="btn secondary sm" data-act="login-open" id="loginBtn" data-i="login">Войти</button>
+    <a class="btn sm hide-sm" href="#enroll" data-i="join">Записаться</a>
+    <button class="menu" data-act="toggle-nav" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</div></header>
+
+<main id="publicSite">
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow" data-i="eyebrow">ТВОЁ БУДУЩЕЕ НАЧИНАЕТСЯ ЗДЕСЬ</div>
+    <h1 data-ih="heroTitle">Открой свой <span>путь к знаниям</span></h1>
+    <p data-i="heroText">Изучай языки, развивай навыки и уверенно двигайся к своим целям вместе с STUDY WAY.</p>
+    <div class="hero-buttons"><a class="btn" href="#enroll" data-i="trial">Записаться на пробное занятие</a><a class="btn secondary" href="#courses" data-i="ourCourses">Наши курсы</a></div>
+    <div class="stats">
+      <div class="stat"><b>6+</b><small data-i="stat1">направлений обучения</small></div>
+      <div class="stat"><b>3</b><small data-i="stat2">языка сайта: RU · KG · EN</small></div>
+      <div class="stat"><b>24/7</b><small data-i="stat3">онлайн-кабинет ученика</small></div>
+    </div>
+  </div>
+  <div class="hero-art"><div class="art-card"><strong>LEARN • GROW • SUCCEED</strong><span data-i="artText">Твои знания — твоя сила. Сделай следующий шаг уже сегодня.</span></div></div>
+</div></section>
+
+<section id="courses"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="ourDirection">НАПРАВЛЕНИЯ ОБУЧЕНИЯ</div><h2 data-i="coursesTitle">Выбери свой курс</h2><p data-i="coursesText">Подбери направление, которое поможет тебе учиться, развиваться и достигать новых результатов.</p></div>
+  <div class="grid" id="courseCards"></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="whyUs">ПОЧЕМУ STUDY WAY</div><h2 data-i="aboutTitle">Учёба с понятной целью</h2><p data-i="aboutText">Помогаем детям и взрослым развивать знания, языковые навыки и уверенность в себе. Поддерживающая атмосфера, внимательные преподаватели и системный подход.</p></div>
+  <div class="steps">
+    <div class="step"><b>01</b><h3 data-i="step1">Понятный старт</h3><p data-i="step1Text">Определи цель и выбери подходящее направление.</p></div>
+    <div class="step"><b>02</b><h3 data-i="step2">Регулярная практика</h3><p data-i="step2Text">Закрепляй знания на занятиях и выполняй задания.</p></div>
+    <div class="step"><b>03</b><h3 data-i="step3">Отслеживай прогресс</h3><p data-i="step3Text">Смотри на свои результаты в личном кабинете и двигайся дальше.</p></div>
+  </div>
+</div></section>
+
+<section id="schedule"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="planning">ПЛАНИРУЙ ОБУЧЕНИЕ</div><h2 data-i="scheduleTitle">Расписание занятий</h2><p data-i="scheduleText">Актуальные дни и время для вашей группы уточняйте у администратора.</p></div>
+  <div class="two">
+    <div><h3 class="sub" data-i="bellsTitle">Время уроков</h3><div class="tablewrap"><table class="schedule"><thead><tr><th>№</th><th data-i="timeCol">Время</th></tr></thead><tbody id="bellsBody"></tbody></table></div></div>
+    <div><h3 class="sub" data-i="groupsTitle">Расписание групп</h3><div class="tablewrap"><table class="schedule"><thead><tr><th data-i="groupCol">Группа</th><th data-i="daysCol">Дни</th><th data-i="timeCol">Время</th><th data-i="teacherCol">Преподаватель</th></tr></thead><tbody id="groupsBody"></tbody></table></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="updates">БУДЬ В КУРСЕ</div><h2 data-i="newsTitle">Новости и объявления</h2><p data-i="newsText">Наборы в группы, изменения расписания и события центра.</p></div>
+  <div class="grid" id="newsCards"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="feedback">ОТЗЫВЫ</div><h2 data-i="reviewsTitle">Важно мнение учеников</h2><p data-i="reviewsText">Ваши впечатления помогают нам становиться лучше.</p></div>
+  <div class="grid" id="reviewCards"></div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap narrow">
+  <div class="section-head"><div class="eyebrow" data-i="faqTag">ЧАСТЫЕ ВОПРОСЫ</div><h2 data-i="faqTitle">Отвечаем заранее</h2></div>
+  <details class="faq"><summary data-i="q1">Как записаться на пробное занятие?</summary><p data-i="a1">Оставьте заявку в форме ниже или напишите нам в WhatsApp — администратор свяжется с вами и подберёт группу.</p></details>
+  <details class="faq"><summary data-i="q2">Для кого подходят занятия?</summary><p data-i="a2">Мы занимаемся и с детьми, и со взрослыми. Укажите возраст ученика в комментарии к заявке.</p></details>
+  <details class="faq"><summary data-i="q3">Где узнать актуальное расписание?</summary><p data-i="a3">Расписание публикуется на этом сайте, а точные дни и время для вашей группы подскажет администратор.</p></details>
+  <details class="faq"><summary data-i="q4">Как попасть в личный кабинет?</summary><p data-i="a4">Нажмите «Регистрация», отправьте заявку — после подтверждения администратором вы сможете войти по своему логину и паролю.</p></details>
+</div></section>
+
+<section id="enroll"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="startToday">СДЕЛАЙ ПЕРВЫЙ ШАГ</div><h2 data-i="enrollTitle">Запись на обучение</h2><p data-i="enrollText">Оставь заявку — администратор свяжется с тобой и уточнит детали.</p></div>
+  <div class="formbox"><form id="enrollForm" class="formgrid" novalidate>
+    <div class="field"><label for="name" data-i="nameLabel">Имя</label><input id="name" name="name" required maxlength="80" autocomplete="name" data-ip="namePh" placeholder="Как к тебе обращаться"></div>
+    <div class="field"><label for="phone" data-i="phoneLabel">Номер телефона</label><input id="phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+996 ..."></div>
+    <div class="field"><label for="course" data-i="courseLabel">Интересующий курс</label><select id="course" name="course"></select></div>
+    <div class="field"><label for="format" data-i="formatLabel">Тип занятия</label><select id="format" name="type"><option value="trial" data-i="fmtTrial">Пробное занятие</option><option value="course" data-i="fmtCourse">Запись на курс</option></select></div>
+    <div class="field full"><label for="message" data-i="messageLabel">Комментарий (необязательно)</label><textarea id="message" name="message" rows="3" maxlength="400" data-ip="msgPh" placeholder="Удобное время, возраст ученика или вопрос"></textarea></div>
+    <div class="field full"><button class="btn" type="submit" data-i="sendRequest">Отправить заявку</button><p class="notice" id="enrollMsg" role="status"></p></div>
+  </form></div>
+</div></section>
+
+<section class="band" id="contacts"><div class="wrap">
+  <div class="section-head"><div class="eyebrow" data-i="findUs">МЫ РЯДОМ</div><h2 data-i="contactsTitle">Контакты и расположение</h2><p data-i="contactsText">Будем рады ответить на вопросы и помочь выбрать подходящий курс.</p></div>
+  <div class="two">
+    <div class="card"><h3 data-i="addressTitle">Адрес</h3><p>ул. Мамаджан, 140<br><span data-i="landmark">Ориентир: школа М. Сабирова</span></p>
+      <p class="mt"><b data-i="phoneTitle">Телефон / WhatsApp</b><br><a href="tel:+996551135379">0551 135 379</a></p>
+      <p><b>Instagram</b><br><a href="https://instagram.com/studyway.academy2" target="_blank" rel="noopener">@studyway.academy2 ↗</a></p>
+      <div class="row"><a class="btn" href="https://wa.me/996551135379" target="_blank" rel="noopener" data-i="writeWhatsapp">Написать в WhatsApp</a><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.%20%D0%9C%D0%B0%D0%BC%D0%B0%D0%B4%D0%B6%D0%B0%D0%BD%2C%20140" target="_blank" rel="noopener" data-i="openMap">Открыть на карте</a></div>
+    </div>
+    <div class="card center"><div class="bigmark">⌖</div><h3>STUDY WAY</h3><p data-i="hoursNote">Часы работы и свободные места уточняйте по телефону или в WhatsApp.</p></div>
+  </div>
+</div></section>
+</main>
+
+<section class="dash" id="dashboard" hidden>
+  <div class="wrap">
+    <div class="dash-head"><div><div class="eyebrow">STUDY WAY · PORTAL</div><h1 id="dashTitle"></h1><p id="dashSub" class="muted"></p></div><div class="row"><button class="btn secondary sm" data-act="home-site">← Сайт</button><button class="btn sm" data-act="logout">Выйти</button></div></div>
+    <div id="dashContent"></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="wrap footer-grid">
+  <div><div class="brand"><span>STUDY WAY<small>EDUCATION CENTER</small></span></div><p data-i="footerText">Знания открывают новые возможности.</p></div>
+  <div><b data-i="quickLinks">Быстрые ссылки</b><p><a href="#courses" data-i="navCourses">Курсы</a></p><p><a href="#schedule" data-i="navSchedule">Расписание</a></p><p><a href="#enroll" data-i="enrollTitle">Запись на обучение</a></p></div>
+  <div><b data-i="contactUs">Связаться с нами</b><p><a href="tel:+996551135379">0551 135 379</a></p><p><a href="https://instagram.com/studyway.academy2" target="_blank" rel="noopener">@studyway.academy2</a></p></div>
+  <div class="footline">© <span id="year"></span> STUDY WAY. <span data-i="rights">Все права защищены.</span></div>
+</div></footer>
+
+<div class="modal" id="loginModal" hidden><div class="modal-inner">
+  <button class="close" data-act="close" aria-label="Close">×</button>
+  <h3 data-i="loginTitle">Вход в личный кабинет</h3>
+  <form id="loginForm">
+    <div class="field"><label for="lu" data-i="username">Логин</label><input id="lu" name="username" required autocomplete="username" autocapitalize="none"></div>
+    <div class="field"><label for="lp" data-i="password">Пароль</label><input id="lp" name="password" type="password" required autocomplete="current-password"></div>
+    <button class="btn block" type="submit" data-i="login">Войти</button>
+    <p class="err" id="loginError" role="alert"></p>
+  </form>
+  <p class="notice"><span data-i="loginHint">Ученики, учителя и администратор входят по логину и паролю.</span> <a href="#" data-act="register-open" data-i="noAccount">Нет аккаунта? Регистрация</a></p>
+</div></div>
+
+<div class="modal" id="registerModal" hidden><div class="modal-inner">
+  <button class="close" data-act="close" aria-label="Close">×</button>
+  <h3 data-i="regTitle">Регистрация ученика</h3>
+  <p class="notice" data-i="regHint">Отправьте заявку. После подтверждения администратором вы сможете войти в личный кабинет.</p>
+  <form id="registerForm">
+    <div class="field"><label data-i="nameFull">Имя и фамилия</label><input name="name" required maxlength="80" autocomplete="name"></div>
+    <div class="field"><label data-i="wantLogin">Желаемый логин</label><input name="username" required minlength="3" maxlength="30" pattern="[A-Za-z0-9_.\-]{3,30}" autocapitalize="none" autocomplete="username"></div>
+    <div class="field"><label data-i="password">Пароль</label><input name="password" type="password" required minlength="8" maxlength="100" autocomplete="new-password"><small class="muted" data-i="pwHint">Не короче 8 символов</small></div>
+    <div class="field"><label data-i="phoneLabel">Номер телефона</label><input name="phone" type="tel" required maxlength="30" autocomplete="tel"></div>
+    <div class="field"><label data-i="wantCourse">Желаемый курс</label><select name="course" id="registerCourse"></select></div>
+    <button class="btn block" type="submit" data-i="regSend">Отправить заявку</button>
+    <p class="notice" id="registerMsg" role="status"></p>
+  </form>
+</div></div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
